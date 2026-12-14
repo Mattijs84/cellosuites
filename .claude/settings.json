@@ -4,7 +4,8 @@
       "Bash(python .agents/skills/alchemy-orchestrate/scripts/check_orchestration.py *)",
       "Bash(python .claude/skills/alchemy-orchestrate/scripts/check_orchestration.py *)",
       "Bash(python3 .agents/skills/alchemy-orchestrate/scripts/check_orchestration.py *)",
-      "Bash(python3 .claude/skills/alchemy-orchestrate/scripts/check_orchestration.py *)"
+      "Bash(python3 .claude/skills/alchemy-orchestrate/scripts/check_orchestration.py *)",
+      "Bash(python3 scripts/bachtrack_search.py *)"
     ],
     "ask": [
       "Bash(gh pr create *)",
